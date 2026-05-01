@@ -1,4 +1,8 @@
 .env
 chroma-db/
 temp.pdf
+*.pdf.env
+chroma-db/
+temp.pdf
 *.pdf
+.venv/
