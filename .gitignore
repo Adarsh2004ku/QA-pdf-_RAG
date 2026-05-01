@@ -1,0 +1,4 @@
+.env
+chroma-db/
+temp.pdf
+*.pdf
