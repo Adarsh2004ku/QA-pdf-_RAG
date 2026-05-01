@@ -1,0 +1,84 @@
+**LangChain** is an open-source framework designed to help developers build applications powered by large language models (LLMs) like those from OpenAI.
+
+---
+
+## 🧠 What LangChain Does
+
+LangChain acts as a **toolkit for connecting LLMs with data, tools, and workflows**. Instead of just prompting a model, it lets you build full applications such as:
+
+* Chatbots with memory
+* Document question-answering systems
+* Autonomous agents that can use tools (APIs, databases, etc.)
+* Retrieval-augmented generation (RAG) pipelines
+
+---
+
+## ⚙️ Core Concepts
+
+### 1. Models
+
+LangChain integrates with many LLM providers (like OpenAI, Anthropic, etc.), letting you switch models easily.
+
+### 2. Prompts
+
+It helps you structure and reuse prompts with templates, making outputs more consistent.
+
+### 3. Chains
+
+A **chain** is a sequence of steps combining prompts, models, and logic.
+Example: user input → prompt → LLM → formatted output.
+
+### 4. Memory
+
+Adds **context persistence**, so apps can “remember” past interactions in conversations.
+
+### 5. Tools & Agents
+
+Agents can decide which tools to use dynamically. For example:
+
+* Search the web
+* Query a database
+* Run code
+
+---
+
+## 🔗 Example Use Case
+
+Imagine building a chatbot that answers questions about your company’s documents:
+
+1. Upload documents
+2. Convert them into embeddings
+3. Store them in a vector database
+4. Use LangChain to retrieve relevant chunks
+5. Feed them into an LLM for accurate answers
+
+This is called **RAG (Retrieval-Augmented Generation)**—one of LangChain’s most popular patterns.
+
+---
+
+## 🧰 Tech Stack Around LangChain
+
+* Vector DBs: Pinecone, FAISS, Weaviate
+* LLM APIs: OpenAI, Anthropic
+* Frameworks: Python, JavaScript
+
+---
+
+## 👍 Why Use LangChain?
+
+* Speeds up LLM app development
+* Modular and flexible
+* Huge ecosystem and community
+* Supports advanced workflows (agents, pipelines)
+
+---
+
+## ⚠️ Limitations
+
+* Can add complexity for simple use cases
+* Rapidly evolving (APIs change frequently)
+* Debugging chains/agents can be tricky
+
+---
+
+If you want, I can show you a **simple LangChain example in Python or JavaScript**, or help you build a mini project step-by-step.

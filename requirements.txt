@@ -1,0 +1,38 @@
+# Core
+python-dotenv
+pydantic
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-core
+
+# Mistral AI
+langchain-mistralai
+mistralai
+langchain-mistralai
+
+# Embeddings (choose one)
+sentence-transformers
+# OR if using HuggingFace API:
+# langchain-huggingface
+
+# Vector Database
+faiss-cpu
+# OR:
+# chromadb
+
+# Document loaders
+pypdf
+unstructured
+beautifulsoup4
+
+# Tokenization / utilities
+tiktoken
+
+# API serving (optional)
+fastapi
+uvicorn
+
+# Notebook (optional)
+jupyter
